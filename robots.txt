@@ -1,0 +1,4 @@
+# Not listed in search engines for now.
+# To allow listing later, change "Disallow: /" to "Allow: /" and remove the robots meta tag from each page.
+User-agent: *
+Disallow: /
